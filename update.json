@@ -1,0 +1,27 @@
+{
+  "name": "SMTP (by ROBOTSTXT)",
+  "slug": "robotstxt-smtp",
+  "version": "2.0.0",
+  "download_url": "https://git.robotstxt.es/ROBOTSTXT/robotstxt-smtp/releases/download/2.0.0/robotstxt-smtp-2.0.0.zip",
+  "requires": "6.5",
+  "requires_php": "8.2",
+  "tested": "6.9",
+  "last_updated": "2026-01-29",
+  "author": "ROBOTSTXT",
+  "author_profile": "https://www.robotstxt.es/",
+  "homepage": "https://git.robotstxt.es/ROBOTSTXT/robotstxt-smtp",
+  "description": "Configure WordPress to send emails through SMTP with detailed controls. Supports multiple SMTP providers, logging, diagnostics, and network/site-level configuration.",
+  "changelog": "<h3>2.0.0 - 2026-01-29</h3><ul><li><strong>Security:</strong> Comprehensive security audit and hardening</li><li><strong>Security:</strong> Enhanced nonce validation across all forms and actions</li><li><strong>Security:</strong> Improved input sanitization and validation</li><li><strong>Security:</strong> Enhanced password encryption and migration</li><li><strong>Security:</strong> Secure handling of superglobals and transients</li><li><strong>Security:</strong> Strengthened regex patterns and port number validation</li><li><strong>Added:</strong> Reply-To header support for Amazon SES</li><li><strong>Fixed:</strong> Access control and form handling improvements</li><li><strong>Fixed:</strong> WordPress Multisite rate limiting enhancements</li><li><strong>Fixed:</strong> Empty password field handling</li><li><strong>Improved:</strong> Code quality and PHPDoc documentation</li></ul><h3>1.2.0 - 2026-01-27</h3><ul><li>Enhanced DNS blacklist checking with error handling</li><li>Added rate limiting for DNSBL queries</li><li>Improved caching mechanism for DNS results</li><li>Fixed warnings in SMTP diagnostics</li><li>Security improvements and code optimization</li></ul>",
+  "sections": {
+    "description": "Configure WordPress to send emails through SMTP with detailed controls. Supports multiple SMTP providers, logging, diagnostics, and network/site-level configuration.",
+    "changelog": "<h3>2.0.0 - 2026-01-29</h3><ul><li><strong>Security:</strong> Comprehensive security audit and hardening</li><li><strong>Security:</strong> Enhanced nonce validation across all forms and actions</li><li><strong>Security:</strong> Improved input sanitization and validation</li><li><strong>Security:</strong> Enhanced password encryption and migration</li><li><strong>Security:</strong> Secure handling of superglobals and transients</li><li><strong>Security:</strong> Strengthened regex patterns and port number validation</li><li><strong>Added:</strong> Reply-To header support for Amazon SES</li><li><strong>Fixed:</strong> Access control and form handling improvements</li><li><strong>Fixed:</strong> WordPress Multisite rate limiting enhancements</li><li><strong>Fixed:</strong> Empty password field handling</li><li><strong>Improved:</strong> Code quality and PHPDoc documentation</li></ul><h3>1.2.0 - 2026-01-27</h3><ul><li>Enhanced DNS blacklist checking with error handling</li><li>Added rate limiting for DNSBL queries</li><li>Improved caching mechanism for DNS results</li><li>Fixed warnings in SMTP diagnostics</li><li>Security improvements and code optimization</li></ul>"
+  },
+  "banners": {
+    "low": "",
+    "high": ""
+  },
+  "icons": {
+    "1x": "",
+    "2x": ""
+  }
+}

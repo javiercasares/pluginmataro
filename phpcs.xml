@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<ruleset name="Fishing Log">
+	<description>Fishing Log Plugin Coding Standards</description>
+
+	<file>.</file>
+
+	<exclude-pattern>vendor/*</exclude-pattern>
+	<exclude-pattern>robotstxt-updater.php</exclude-pattern>
+
+	<arg name="extensions" value="php"/>
+	<arg name="colors"/>
+	<arg value="sp"/>
+
+	<rule ref="WordPress"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="pluginmataro"/>
+			</property>
+		</properties>
+	</rule>
+
+	<!-- Each controller file intentionally contains the WP_List_Table subclass
+	     alongside the controller class. These sniffs are excluded accordingly. -->
+	<rule ref="WordPress.Files.FileName.InvalidClassFileName">
+		<severity>0</severity>
+	</rule>
+	<rule ref="Generic.Files.OneObjectStructurePerFile">
+		<severity>0</severity>
+	</rule>
+
+	<!-- Direct queries on custom tables are intentional and properly prepared. -->
+	<rule ref="WordPress.DB.DirectDatabaseQuery.DirectQuery">
+		<severity>0</severity>
+	</rule>
+	<rule ref="WordPress.DB.DirectDatabaseQuery.NoCaching">
+		<severity>0</severity>
+	</rule>
+
+	<config name="minimum_supported_wp_version" value="6.7"/>
+</ruleset>

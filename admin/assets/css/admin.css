@@ -1,0 +1,99 @@
+/* Fishing Log — Admin styles */
+
+/* Form tables */
+.fishing-log-form-table th {
+	width: 200px;
+}
+
+/* Catches repeater */
+#fishing-log-catches {
+	margin-top: 10px;
+}
+
+#fishing-log-catches table {
+	border-collapse: collapse;
+	width: 100%;
+}
+
+#fishing-log-catches th,
+#fishing-log-catches td {
+	padding: 6px 8px;
+	text-align: left;
+	border-bottom: 1px solid #ddd;
+}
+
+#fishing-log-catches th {
+	background: #f9f9f9;
+	font-weight: 600;
+}
+
+.fishing-log-catch-row td {
+	vertical-align: middle;
+}
+
+.fishing-log-catch-row input[type="number"],
+.fishing-log-catch-row input[type="text"] {
+	width: 100%;
+}
+
+.fishing-log-catch-row select {
+	width: 100%;
+}
+
+#fishing-log-add-catch {
+	margin-top: 8px;
+}
+
+/* Gear checkboxes */
+#fishing-log-gear-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 6px;
+}
+
+#fishing-log-gear-list label {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	background: #f9f9f9;
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 4px 8px;
+	cursor: pointer;
+}
+
+#fishing-log-gear-list label:hover {
+	background: #e8f0fe;
+}
+
+/* Required indicator */
+.fishing-log-required {
+	color: #dc3232;
+	margin-left: 2px;
+}
+
+/* Filter bar */
+.fishing-log-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: flex-end;
+	margin-bottom: 12px;
+	padding: 10px;
+	background: #f9f9f9;
+	border: 1px solid #ddd;
+}
+
+.fishing-log-filters label {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.fishing-log-filters input,
+.fishing-log-filters select {
+	min-width: 140px;
+}
